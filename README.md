@@ -6,7 +6,7 @@ A small, dependency-free portfolio website for GitHub Pages.
 
 - Project descriptions are in `index.html`.
 - Commit counts, monthly totals, and recent milestones are in `app.js`.
-- The statistics are a snapshot of the local Git histories through 2026-12-10: 16 MatchHub commits on the current development branch and 10 cpp-journey commits.
+- The statistics are a snapshot of the local Git histories through 2026-12-13: 16 MatchHub commits on the current development branch and 11 cpp-journey commits.
 - Refresh `portfolioData` after future work so the public activity panel stays current. The MatchHub repository is private; the page reports its history snapshot without publishing its source.
 
 ## Local preview
