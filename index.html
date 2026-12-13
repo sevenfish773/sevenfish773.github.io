@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101311">
+    <meta name="description" content="Sevenfish 的 C++ 游戏研发作品集：MatchHub 匹配大厅原型、C++ 学习项目与 Git 提交时间线。">
+    <title>Sevenfish — C++ 游戏研发作品集</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Sevenfish 首页">
+        <span class="brand-mark">S<span>F</span></span>
+        <span class="brand-name">SEVENFISH<span> / PORTFOLIO</span></span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#projects">项目</a>
+        <a href="#activity">开发记录</a>
+        <a class="nav-github" href="https://github.com/sevenfish773" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> C++ · GAME SYSTEMS · IN PROGRESS</p>
+          <h1>把想法，<br><span>做成可运行的系统。</span></h1>
+          <p class="hero-description">你好，我是 Sevenfish，正在学习 C++ 游戏开发与系统设计。这里记录我动手构建、测试和迭代的项目。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">浏览项目 <span>↓</span></a>
+            <a class="text-link" href="https://github.com/sevenfish773" target="_blank" rel="noreferrer">查看 GitHub 主页 <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-side" aria-label="作品集概览">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-core"><span>BUILD</span><strong>26</strong><span>COMMITS</span></div>
+          <span class="hero-coordinate coordinate-one">C++17 / TCP</span>
+          <span class="hero-coordinate coordinate-two">2026 — NOW</span>
+          <span class="hero-cross cross-one">+</span>
+          <span class="hero-cross cross-two">+</span>
+        </div>
+      </section>
+
+      <section class="metrics section-wrap" aria-label="开发记录摘要">
+        <div class="metric"><strong data-stat="commits">26</strong><span>仓库提交记录</span></div>
+        <div class="metric"><strong data-stat="projects">02</strong><span>持续迭代项目</span></div>
+        <div class="metric"><strong data-stat="months">03</strong><span>有记录的月份</span></div>
+        <div class="metric metric-updated"><span class="metric-label">最近更新</span><strong data-stat="updated">2026.12.10</strong><span>来自 Git 提交历史</span></div>
+      </section>
+
+      <section class="projects section-wrap" id="projects">
+        <div class="section-heading">
+          <div><p class="eyebrow">SELECTED WORK / 01—02</p><h2>项目<span class="heading-dot">.</span></h2></div>
+          <p>从可验证的小系统开始，逐步积累工程实践。</p>
+        </div>
+
+        <article class="project-card project-featured">
+          <div class="project-art matchhub-art" aria-hidden="true">
+            <div class="art-grid"></div>
+            <div class="match-node node-a">A</div><div class="match-node node-b">B</div>
+            <div class="match-line"></div>
+            <div class="match-room"><span>ROOM</span><strong>2P</strong></div>
+            <span class="art-caption">MATCH / CONFIRM / READY</span>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-index">01 / BACKEND</span><span class="project-state"><i></i> 持续迭代</span></div>
+            <h3>MatchHub</h3>
+            <p class="project-subtitle">单机 C++17 游戏大厅匹配服务原型</p>
+            <p class="project-description">从 TCP 帧协议到匹配队列、双方确认和房间状态流转，配有本机网页演示。重点练习协程网络服务、状态管理和可重复验证。</p>
+            <div class="tag-list"><span>C++17</span><span>libco</span><span>TCP</span><span>CMake</span><span>Python</span></div>
+            <div class="project-facts">
+              <div><span>主要功能</span><strong>匹配 · 确认 · 房间生命周期</strong></div>
+              <div><span>验证记录</span><strong>9/9 CTest · 桌面与窄屏流程</strong></div>
+              <div><span>Git 记录</span><strong>16 次提交 · 2026.11—12.10</strong></div>
+            </div>
+            <div class="project-foot"><span class="private-note">源码仓库当前为私有</span><a href="https://github.com/sevenfish773/matchhub-cpp" target="_blank" rel="noreferrer" aria-label="MatchHub GitHub 仓库（当前为私有）">仓库入口 ↗</a></div>
+          </div>
+        </article>
+
+        <article class="project-card project-secondary">
+          <div class="project-art journey-art" aria-hidden="true">
+            <div class="journey-line"></div>
+            <span class="journey-step step-one">C</span><span class="journey-step step-two">C++</span><span class="journey-step step-three">STL</span>
+            <span class="journey-label label-one">POINTERS</span><span class="journey-label label-two">ALGORITHMS</span>
+            <span class="journey-spark">✳</span>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-index">02 / LEARNING LOG</span><span class="project-state project-state-muted"><i></i> 持续学习</span></div>
+            <h3>cpp-journey</h3>
+            <p class="project-subtitle">从 C 基础到 C++ 游戏开发的练习记录</p>
+            <p class="project-description">包含手写字符串函数、内存与指针笔记，以及带自动化测试的算法题解。用小练习巩固语言基础和调试习惯。</p>
+            <div class="tag-list"><span>C</span><span>C++ 学习路径</span><span>算法</span><span>CTest</span></div>
+            <div class="project-facts">
+              <div><span>练习内容</span><strong>4 个字符串函数 · 5 道算法题</strong></div>
+              <div><span>Git 记录</span><strong>10 次提交 · 2026.10—11.28</strong></div>
+            </div>
+            <div class="project-foot"><span class="public-note">公开仓库</span><a href="https://github.com/sevenfish773/cpp-journey" target="_blank" rel="noreferrer">查看源码 ↗</a></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="activity-section" id="activity">
+        <div class="section-wrap activity-inner">
+          <div class="section-heading activity-heading">
+            <div><p class="eyebrow">GIT HISTORY / SNAPSHOT</p><h2>持续构建<span class="heading-dot">.</span></h2></div>
+            <p>按仓库 Git 历史汇总的提交记录。它展示迭代节奏，不等同于每日打卡。</p>
+          </div>
+          <div class="activity-panel">
+            <div class="activity-summary">
+              <div><span class="big-number" data-stat="commits">26</span><span class="big-label">COMMITS</span></div>
+              <p>两个项目的提交记录<br><span data-stat="period">2026.10 — 2026.12</span></p>
+              <p class="activity-asof">统计快照：2026.12.10</p>
+            </div>
+            <div class="chart-area">
+              <div class="chart-title"><span>每月提交记录</span><span class="chart-legend"><i></i> commits</span></div>
+              <div class="commit-chart" id="commit-chart" role="img" aria-label="2026 年 10 月 9 次，11 月 12 次，12 月 5 次提交"></div>
+              <div class="chart-foot"><span>记录来自本地 Git 历史</span><span>更新至 2026.12.10</span></div>
+            </div>
+          </div>
+          <div class="activity-timeline" id="activity-timeline" aria-label="近期项目提交记录"></div>
+          <p class="activity-note">说明：提交数据按本地仓库历史整理；MatchHub 源码仓库目前是私有的，网站公开展示项目简介与统计快照。</p>
+        </div>
+      </section>
+
+      <footer class="site-footer section-wrap">
+        <div><span class="brand-mark footer-mark">S<span>F</span></span><p>继续做，继续验证。</p></div>
+        <a href="https://github.com/sevenfish773" target="_blank" rel="noreferrer">github.com/sevenfish773 ↗</a>
+        <span class="footer-copy">© 2026 Sevenfish · Built with C++ curiosity</span>
+      </footer>
+    </main>
+  </body>
+</html>
