@@ -1,14 +1,16 @@
 const portfolioData = {
   snapshotDate: "2026-12-13",
-  totalCommits: 27,
-  projects: 2,
+  totalCommits: 29,
+  projects: 3,
   months: [
     { label: "2026.10", commits: 9 },
     { label: "2026.11", commits: 12 },
-    { label: "2026.12", commits: 6 },
+    { label: "2026.12", commits: 8 },
   ],
   recent: [
     { date: "2026.12.13", project: "CPP-JOURNEY", title: "整理并提交 56 道 C++ 参考题解" },
+    { date: "2026.12.11", project: "DRONE DELIVERY", title: "加入双人合作无人机飞行原型" },
+    { date: "2026.12.10", project: "DRONE DELIVERY", title: "初始化双人游戏工程" },
     { date: "2026.12.10", project: "MATCHHUB", title: "记录大厅演示最终验证" },
     { date: "2026.12.08", project: "MATCHHUB", title: "完善双人大厅与取消后重连流程" },
     { date: "2026.12.07", project: "MATCHHUB", title: "完成本地双人大厅演示" },

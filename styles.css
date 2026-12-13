@@ -101,6 +101,16 @@ h2 { margin-bottom: 0; font-size: clamp(31px, 4vw, 45px); line-height: 1.1; lett
 .journey-step { position: absolute; top: 43%; width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid #9ba8ff; border-radius: 50%; background: #242b43; color: #dce2ff; font: 10px var(--mono); }
 .step-one { left: 18%; }.step-two { left: 47%; top: 29%; border-color: var(--accent); color: var(--accent); }.step-three { right: 17%; top: 44%; border-color: var(--mint); color: var(--mint); }
 .journey-label { position: absolute; color: #8f9bb2; font: 8px var(--mono); letter-spacing: .12em; }.label-one { left: 14%; bottom: 29%; }.label-two { right: 9%; bottom: 24%; }.journey-spark { position: absolute; top: 18%; right: 22%; color: var(--accent); font-size: 23px; }
+.drone-art { background: radial-gradient(ellipse at 50% 43%, rgba(88, 171, 185, .22), transparent 43%), linear-gradient(145deg, #1b3440, #111a20 78%); }
+.drone-art::before { content: ""; position: absolute; inset: 0; opacity: .18; background-image: linear-gradient(rgba(132, 226, 218, .18) 1px, transparent 1px), linear-gradient(90deg, rgba(132, 226, 218, .18) 1px, transparent 1px); background-size: 34px 34px; transform: perspective(300px) rotateX(54deg) scale(1.35); transform-origin: center bottom; }
+.drone-city { position: absolute; bottom: 0; width: 17%; border: 1px solid rgba(151, 215, 207, .24); background: linear-gradient(110deg, #314b52, #1b2d35); }
+.building-one { left: 4%; height: 35%; }.building-two { left: 23%; height: 56%; width: 20%; }.building-three { right: 21%; height: 43%; width: 19%; }.building-four { right: 3%; height: 66%; width: 16%; }
+.drone-route { position: absolute; top: 56%; left: 12%; width: 73%; border-top: 1px dashed rgba(126, 255, 218, .7); transform: rotate(-14deg); }
+.delivery-beacon { position: absolute; right: 16%; top: 29%; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid #78ffe1; border-radius: 50%; color: #a8ffeb; background: rgba(38, 103, 90, .38); box-shadow: 0 0 24px rgba(102, 255, 208, .2); font: 7px var(--mono); }
+.drone-craft { position: absolute; z-index: 2; left: 43%; top: 43%; width: 100px; height: 58px; transform: rotate(-9deg); }
+.craft-body { position: absolute; left: 34px; top: 24px; width: 33px; height: 12px; border: 1px solid #ffe7a1; border-radius: 4px; background: #d9b96c; box-shadow: 0 0 18px rgba(255, 226, 138, .25); }
+.craft-arm { position: absolute; top: 28px; left: 14px; width: 73px; height: 3px; background: #c2d7cf; }.arm-one { transform: rotate(26deg); }.arm-two { transform: rotate(-26deg); }
+.rotor { position: absolute; width: 19px; height: 4px; border: 1px solid #8fe7d2; border-radius: 50%; background: rgba(110, 222, 200, .25); }.rotor-one { left: 8px; top: 8px; }.rotor-two { right: 8px; top: 8px; }.rotor-three { left: 8px; bottom: 7px; }.rotor-four { right: 8px; bottom: 7px; }
 .project-secondary .project-content { padding-block: 27px; }.project-secondary .project-art { min-height: 340px; }
 
 .activity-section { padding: 82px 0 84px; background: #151a17; border-block: 1px solid #222b25; }
